@@ -1,0 +1,23 @@
+# Core dependencies
+python-dotenv==1.0.0
+pydantic==2.6.4
+loguru==0.7.2
+
+# Video processing
+yt-dlp==2024.4.9
+moviepy==1.0.3
+ffmpeg-python==0.2.0
+opencv-python==4.9.0.80
+
+# AI/ML
+openai-whisper==20231117
+torch==2.2.1
+torchvision==0.17.1
+
+# LLM Integration
+openai==1.12.0
+google-generativeai==0.3.2
+
+# Utilities
+tqdm==4.66.2
+python-magic==0.4.27
