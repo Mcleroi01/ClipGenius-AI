@@ -6,12 +6,12 @@ with open("README.md", "r", encoding="utf-8") as fh:
 setup(
     name="clipgenius-ai",
     version="0.1.0",
-    author="Your Name",
-    author_email="your.email@example.com",
+    author="Carlo Musongela",
+    author_email="carlomusongela1@gmail.com",
     description="An AI-powered tool to transform long videos into engaging short clips",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/clipgenius-ai",
+    url="https://github.com/mcleroi01/clipgenius-ai",
     packages=find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",
